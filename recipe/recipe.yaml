@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.9"
-  version: "1.9.3"
+  version: "1.10.0"
 
 package:
   name: arlpy
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/arlpy/arlpy-${{ version }}.tar.gz
-  sha256: 01673a34267018af3d9ec56b96ef86582254b7593c14f32778d796a8c3d3e739
+  sha256: 9d1dc45b5a13009cfe6962b774ad430094b30d3706479ebaddd5e8298dc10933
 
 build:
   number: 0
